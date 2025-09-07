@@ -1,0 +1,202 @@
+body {
+    background-color: rgb(39, 36, 39);
+}
+
+.sec {
+    height: auto;
+    background: linear-gradient(to bottom, #26093b, #f06dc9);
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    padding: 0 10px;
+}
+
+/*nav*/
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+nav a {
+    font-size: 22px;
+    color: white;
+    text-decoration: none;
+}
+
+/*sec-hero*/
+.hero {
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px;
+    color: white;
+    margin: 40px;
+}
+
+.hero h1 {
+    font-size: 4em;
+    margin-bottom: 20px;
+}
+
+
+/*form*/
+.form {
+    height: auto;
+    background: linear-gradient(to top, #332a2e, #f06dc9);
+    width: auto;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+    padding: 20px;
+    line-height: 1.6rem;
+    flex-wrap: wrap;
+}
+
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+    padding: 50px;
+}
+
+.contact-details {
+    text-align: center;
+    font-size: 22px;
+}
+
+.contact-details strong {
+    display: block;
+    margin-top: 10px;
+    padding: 10px 10px 0px 10px;
+}
+
+.online-inquiry {
+    max-width: 400px;
+    align-items: center;
+}
+
+.online-inquiry h3 {
+    text-align: center;
+    font-size: 24px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #190a24;
+    font-size: 1rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 7px;
+    border: 1px solid #c7c5c5;
+    border-radius: 4px;
+    font-size: 16px;
+    line-height: 1.2rem;
+}
+
+form {
+    align-items: center;
+}
+
+textarea {
+    resize: none;
+    height: 150px;
+}
+
+.buttons {
+    margin-top: 15px;
+    display: flex;
+    gap: 15px;
+}
+
+.buttons button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    font-weight: bold;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.submit-btn {
+    background-color: rgb(31, 6, 39);
+}
+
+.reset-btn {
+    background-color: rgb(31, 6, 39);
+}
+
+/*footer*/
+footer {
+    background: linear-gradient(to bottom, #332a2e, #1f1b1d);
+    color: white;
+    padding: 40px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Responsive styles*/
+@media screen and (max-width: 768px) {
+
+    .sec,
+    .form,
+    footer {
+        margin: 0;
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    .sec>*,
+    .form>*,
+    footer>* {
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+
+    .form {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        height: auto;
+    }
+
+    .contact-details,
+    .online-inquiry {
+        width: 95%;
+        max-width: 500px;
+    }
+
+    .hero h1 {
+        font-size: 2.5em;
+    }
+}
